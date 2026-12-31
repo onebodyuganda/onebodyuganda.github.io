@@ -49,7 +49,7 @@ nav{display:flex;gap:4px}nav a{padding:10px 11px;font-size:16px;text-decoration:
 <a href="#calling"><span lang="ko">소명과 비전</span><span lang="en">Calling</span></a>
 <a href="#ministry"><span lang="ko">주요 사역</span><span lang="en">Ministry</span></a>
 <a href="#fruit"><span lang="ko">사역의 열매</span><span lang="en">Impact</span></a>
-<a href="#prayer"><span lang="ko">기도제목</span><span lang="en">Prayer</span></a>
+<a href="#prayer"><span lang="ko">이달의 기도제목</span><span lang="en">Prayer</span></a>
 </nav>
 <button id="lang" type="button"><span lang="ko">English</span><span lang="en">한국어</span></button>
 <a class="btn gold" href="#support"><span lang="ko">후원하기</span><span lang="en">Support</span></a>
@@ -304,13 +304,19 @@ dt{color:#4d6259;font-size:17px}dd{margin:0;font-weight:600}
 <style>
 #prayer{background:var(--green);color:var(--ivory)}#prayer h2{max-width:15em}
 .pray{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin:clamp(32px,5vw,56px) 0 36px}.pray article{border-top:3px solid var(--gold);padding-top:24px}.pray h3{margin-bottom:14px;color:#f3dca8}
+.pray{counter-reset:pray}.pray article{counter-increment:pray}.pray h3::before{content:counter(pray) ". "}.pmonth{color:#f3dca8;font-size:clamp(20px,2.2vw,26px);margin-bottom:8px}.plead{margin-top:18px}
 @media(max-width:820px){.pray{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="prayer" class="band"><div class="in">
-<h2><span lang="ko">기도는 거리를 뛰어넘는 가장 아름다운 동역입니다</span><span lang="en">Prayer is the most beautiful partnership, across any distance</span></h2>
+<p class="pmonth serif" id="pmonth"><span lang="ko">2027년 1월</span><span lang="en">January 2027</span></p>
+<h2><span lang="ko">이달의 기도제목</span><span lang="en">Prayer requests this month</span></h2>
+<p class="plead"><span lang="ko">기도는 거리를 뛰어넘는 가장 아름다운 동역입니다.</span><span lang="en">Prayer is the most beautiful partnership, across any distance.</span></p>
 <div class="pray" id="prayers">
-<article><h3><span lang="ko">현지 목회자들의 영적 성장</span><span lang="en">Spiritual growth of local pastors</span></h3><p lang="ko">우간다의 모든 교회 지도자가 신학 교육의 중요성을 깨닫고 하나님의 말씀을 깊이 공부하며 건강한 교회를 세워갈 수 있도록 기도해 주세요.</p><p lang="en">Pray that every church leader in Uganda will see the value of theological training, study God's Word deeply and build healthy churches.</p></article>
-<article><h3><span lang="ko">선교 사역과 이동의 안전</span><span lang="en">Safety in ministry and travel</span></h3><p lang="ko">이동신학교 사역을 위해 여러 지역을 오가는 모든 여정 가운데 하나님께서 동행하시고 교통사고와 각종 위험으로부터 안전하게 지켜주시도록 기도해 주세요.</p><p lang="en">Pray that God will go with us on every journey for the mobile school, and keep us safe from road accidents and every danger.</p></article>
+<article><h3><span lang="ko">이동신학교(RTCTEP)의 신입생 모집과 새 학기를 위하여</span><span lang="en">New students and the new term at the mobile theological school (RTCTEP)</span></h3><p lang="ko">1월 19일부터 시작되는 이동신학교의 새 학기가 은혜 가운데 진행되게 하소서. 학생 모집 소식이 전해질 때마다 성령께서 사람들의 마음을 감동시키시고, 교회 사역에 비전과 열정을 가진 많은 성도들이 지원하여 귀한 하나님의 일꾼으로 세워지게 하소서.</p><p lang="en">May the new term, which begins on January 19, go forward in God's grace. Wherever news of enrollment is heard, may the Holy Spirit move people's hearts, and may many believers with vision and passion for church ministry apply and be raised up as God's precious workers.</p></article>
+<article><h3><span lang="ko">이동신학교 학생들의 학업과 졸업을 위하여</span><span lang="en">Our students' studies and graduation</span></h3><p lang="ko">5월 7일에 있을 졸업식을 앞두고, 아직 과목을 통과하지 못한 학생들이 포기하지 않고 최선을 다해 공부하게 하소서. 모든 졸업 예정자가 학업을 성공적으로 마치게 하시고, 배운 말씀을 삶과 사역에 적용하며 각자의 사역지에서 성도들을 섬기는 능력 있고 신실한 주님의 일꾼이 되게 하소서.</p><p lang="en">With graduation coming on May 7, may the students who have not yet passed every course keep going and study their best. May all who are due to graduate finish well, apply the Word they have learned to life and ministry, and become able and faithful workers of the Lord who serve believers where they are.</p></article>
+<article><h3><span lang="ko">어린이 바이블타임 성경읽기 사역을 위하여</span><span lang="en">The children's Bible Time reading ministry</span></h3><p lang="ko">어린이 바이블타임 성경읽기 사역이 새해에도 은혜 가운데 지속되게 하소서. 말씀을 읽는 모든 어린이의 마음에 하나님의 말씀이 깊이 뿌리내리게 하시고, 함께 사역하는 모든 교사에게 하늘의 지혜와 사랑, 열정을 더하여 주소서.</p><p lang="en">May the children's Bible Time reading ministry continue in God's grace in the new year. May God's Word take deep root in the heart of every child who reads it, and may every teacher serving with us be given heavenly wisdom, love and passion.</p></article>
+<article><h3><span lang="ko">치얀자 주일학교교회와 지역 커뮤니티센터를 위하여</span><span lang="en">The Chiyanja Sunday school church and community center</span></h3><p lang="ko">현재 진행 중인 치얀자 주일학교교회와 지역 커뮤니티센터 건축에 필요한 모든 재정이 적기에 채워지게 하시고, 모든 건축 과정이 안전하고 순조롭게 진행되어 잘 완공되게 하소서. 이곳이 지역 주민들을 섬기고 복음을 전하며 영혼을 구원하는 생명력 넘치는 선교의 중심지가 되게 하소서. 또한 미국, 캐나다, 호주, 한국 등 여러 나라에서 이 사역에 함께할 헌신된 장·단기 선교사와 사역자들을 세워 주소서.</p><p lang="en">May all the funds needed for the church and community center now being built be provided in time, and may the work go safely and smoothly to completion. May this place become a center of mission full of life, serving local people, sharing the gospel and saving souls. And may God raise up committed long-term and short-term missionaries and workers from the United States, Canada, Australia, Korea and other countries to join this work.</p></article>
+<article><h3><span lang="ko">암으로 투병 중이신 아버님(장인어른)의 치유와 구원을 위하여</span><span lang="en">Healing and salvation for our father (father-in-law), who has cancer</span></h3><p lang="ko">암으로 투병 중이신 아버님께서 힘든 치료 과정을 잘 이겨내실 수 있도록 새 힘과 용기를 더하여 주소서. 의료진에게 지혜를 주시고 적절한 치료의 길을 열어 주시며, 주님의 치유와 회복의 은혜를 허락하소서. 무엇보다 이 시간을 통해 아버님께서 예수님을 인격적으로 만나시고, 구원의 기쁨과 참된 평안을 누리시는 놀라운 은혜가 있게 하소서.</p><p lang="en">May our father be given new strength and courage to come through his difficult cancer treatment. May God give wisdom to the medical team, open the way to the right treatment, and grant healing and recovery. Above all, may he meet Jesus personally in this time and know the joy of salvation and true peace.</p></article>
 </div>
 <button class="btn gold" id="copy" type="button"><span lang="ko">기도제목 복사하기</span><span lang="en">Copy prayer requests</span></button> <span id="copied" role="status"></span>
 </div></section>
@@ -399,7 +405,7 @@ const view=$('view'),big=view.querySelector('img');
 document.querySelectorAll('figure img').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');const open=()=>{big.src=i.src;big.alt=i.alt;view.showModal()};i.onclick=open;i.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}}});
 view.onclick=()=>view.close();
 // 기도제목 복사
-$('copy').onclick=async()=>{const en=root.dataset.lang==='en',txt=(en?'Prayer requests, Uganda mission (김신환 · 이외숙)':'김신환·이외숙 선교사 부부 기도제목')+'\n\n'+[...document.querySelectorAll('#prayers article')].map((a,i)=>(i+1)+'. '+a.querySelector('h3').innerText.trim()+'\n'+a.querySelector(en?'p[lang=en]':'p[lang=ko]').innerText.trim()).join('\n\n');
+$('copy').onclick=async()=>{const en=root.dataset.lang==='en',txt=(en?'Prayer requests, Uganda mission (김신환 · 이외숙)':'김신환·이외숙 선교사 부부 기도제목')+'\n'+$('pmonth').innerText.trim()+'\n\n'+[...document.querySelectorAll('#prayers article')].map((a,i)=>(i+1)+'. '+a.querySelector('h3').innerText.trim()+'\n'+a.querySelector(en?'p[lang=en]':'p[lang=ko]').innerText.trim()).join('\n\n');
   try{await navigator.clipboard.writeText(txt);$('copied').textContent=en?'Copied.':'복사했습니다. 카카오톡에 붙여넣어 나눠 주세요.'}catch{$('copied').textContent=en?'Copy failed. Please select the text above.':'복사하지 못했습니다. 위 글을 직접 선택해 주세요.'}};
 // 계좌번호 복사
 $('copyacct').onclick=async()=>{const en=root.dataset.lang==='en';try{await navigator.clipboard.writeText($('acctno').textContent);$('acctok').textContent=en?'Copied.':'계좌번호를 복사했습니다.'}catch{$('acctok').textContent=en?'Copy failed. Please select the number above.':'복사하지 못했습니다. 위 번호를 직접 선택해 주세요.'}};
